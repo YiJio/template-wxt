@@ -1,0 +1,16 @@
+node_modules/
+.output/
+.wxt/
+stats.html
+web-ext.config.local.*
+
+# store upload keys and credentials: NEVER commit these
+.env.submit
+*.pem
+
+# env files (can opt-in for committing if needed)
+#.env*
+
+*.log
+.DS_Store
+#notes.txt

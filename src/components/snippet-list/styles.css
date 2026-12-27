@@ -1,0 +1,4 @@
+.snippet-list { display: flex; flex-direction: column; gap: var(--space); margin: 0; padding: 0; list-style: none; }
+.snippet-list__item { display: flex; flex-direction: column; gap: 4px; padding: var(--space); background: var(--color-surface); border-radius: var(--radius); }
+.snippet-list__text { margin: 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.snippet-list__source { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 12px; }

@@ -1,0 +1,13 @@
+NOTES TO MYSELF FOR PROJECTS
+
+- EDIT package.json AND wxt.config.ts BEFORE RUNNING `npm i`.
+
+- CHANGE the Firefox ID in wxt.config.ts: it cannot change after publishing.
+
+- NARROW the permissions and content script matches before publishing.
+
+- Replace public/icon/*.png.
+
+- Delete what you don't need (see "Trimming Checklist" in README.md).
+
+- Uncomment from .gitignore.
