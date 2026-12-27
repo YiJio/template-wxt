@@ -1,0 +1,26 @@
+/* inside a shadow root: the page's CSS cannot reach this, and this cannot leak out */
+.selection-toolbar {
+	position: fixed;
+	z-index: 2147483647;
+	display: flex;
+	gap: 2px;
+	padding: 4px;
+	transform: translateX(-50%);
+	background: #1c1c20;
+	color: #ffffff;
+	border-radius: 8px;
+	box-shadow: 0 4px 16px #0006;
+	font: 13px/1.2 system-ui, sans-serif;
+}
+
+.selection-toolbar__button {
+	padding: 6px 10px;
+	background: transparent;
+	color: inherit;
+	border: none;
+	border-radius: 6px;
+	font: inherit;
+	cursor: pointer;
+}
+
+.selection-toolbar__button:hover { background: #ffffff26; }

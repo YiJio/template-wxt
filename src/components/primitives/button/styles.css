@@ -1,0 +1,5 @@
+.button { padding: 8px 12px; border: 1px solid transparent; border-radius: var(--radius); font: inherit; cursor: pointer; }
+.button:disabled { opacity: 0.5; cursor: default; }
+.button--primary { background: var(--color-brand); color: var(--color-on-brand); }
+.button--outline { background: transparent; color: var(--color-text); border-color: var(--color-border); }
+.button--danger { background: transparent; color: var(--color-danger); border-color: var(--color-border); }
